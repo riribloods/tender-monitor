@@ -1,0 +1,26 @@
+# SKK Migas Tender Monitor - Keywords List
+# One keyword per line. Lines starting with # are comments.
+# Keywords are case-insensitive and support partial matching.
+# Edit this file to add/remove keywords without changing any code.
+
+inspection
+subsea
+diving
+pipeline
+underwater
+ROV
+IMR
+offshore
+maintenance
+repair
+survey
+umbilical
+riser
+mooring
+jacket
+wellhead
+flowline
+manifold
+FPSO
+platform
+topside
