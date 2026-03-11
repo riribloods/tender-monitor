@@ -3,24 +3,466 @@
 # Keywords are case-insensitive and support partial matching.
 # Edit this file to add/remove keywords without changing any code.
 
-inspection
+underwater
 subsea
 diving
-pipeline
-underwater
+commercial diving
+offshore diving
+saturation diving
+surface supplied diving
+diving services
+diving contractor
+diving support vessel
+diving inspection
+diving survey
+diving maintenance
+diving repair
+subsea services
+offshore services
+marine services
+underwater inspection
+subsea inspection
+offshore inspection
+pipeline inspection
+platform inspection
+structure inspection
+jacket inspection
+FPSO inspection
+mooring inspection
+anchor inspection
+wellhead inspection
+manifold inspection
+flowline inspection
+riser inspection
+subsea pipeline inspection
+underwater maintenance
+subsea maintenance
+offshore maintenance
+pipeline maintenance
+platform maintenance
+structure maintenance
+underwater repair
+subsea repair
+offshore repair
+pipeline repair
+pipeline leak repair
+pipeline integrity
+asset integrity
+subsea integrity
+structural integrity
+pipeline monitoring
+subsea monitoring
+underwater monitoring
+leak detection
+subsea leak detection
+pipeline installation
+subsea installation
+offshore installation
+subsea tie-in
+pipeline tie-in
+pipeline spool installation
+clamp installation
+pipeline clamp repair
+pipeline coating repair
+anode installation
+anode replacement
+cathodic protection
+cathodic protection survey
+cathodic protection inspection
+corrosion inspection
+marine growth cleaning
+underwater cleaning
+structure cleaning
+high pressure water jetting
+underwater cutting
+underwater welding
+underwater bolting
+bolt tensioning
+subsea grouting
+scour protection
+seabed stabilization
+subsea mapping
+seabed survey
+bathymetry survey
+geophysical survey
+geotechnical survey
 ROV
-IMR
-offshore
-maintenance
-repair
-survey
-umbilical
-riser
-mooring
-jacket
-wellhead
-flowline
-manifold
-FPSO
-platform
-topside
+ROV inspection
+ROV survey
+ROV intervention
+ROV support
+ROV services
+ROV operation
+ROV maintenance
+ROV repair
+ROV monitoring
+ROV navigation
+underwater camera
+underwater photography
+underwater video inspection
+sonar survey
+side scan sonar
+multibeam survey
+subsea cable inspection
+subsea cable installation
+fiber optic cable inspection
+fiber optic cable installation
+umbilical inspection
+umbilical installation
+umbilical repair
+riser installation
+flowline installation
+manifold installation
+wellhead installation
+platform construction
+offshore construction
+subsea construction
+marine construction
+offshore engineering
+subsea engineering
+pipeline engineering
+marine engineering
+subsea project
+offshore project
+marine project
+underwater documentation
+subsea documentation
+offshore documentation
+diving equipment
+diving helmet
+diving umbilical
+diving suit
+diving chamber
+decompression chamber
+hyperbaric chamber
+diving compressor
+diving control system
+diving panel
+diving supervisor
+diving technician
+diving team
+offshore technician
+subsea technician
+ROV pilot
+ROV supervisor
+marine surveyor
+offshore inspector
+subsea inspector
+pipeline inspector
+structure inspector
+corrosion engineer
+offshore engineer
+subsea engineer
+marine engineer
+underwater inspection services
+subsea inspection services
+offshore inspection services
+pipeline inspection services
+diving inspection services
+ROV inspection services
+subsea survey services
+marine survey services
+offshore survey services
+subsea intervention
+subsea intervention services
+pipeline intervention
+offshore intervention
+underwater intervention
+subsea asset inspection
+offshore asset inspection
+pipeline asset inspection
+structure asset inspection
+subsea asset maintenance
+pipeline asset maintenance
+offshore asset maintenance
+subsea cleaning services
+underwater cleaning services
+pipeline cleaning
+subsea coating
+anti corrosion coating
+pipeline coating
+marine coating
+underwater blasting
+hydraulic tools
+subsea hydraulic tools
+underwater drilling
+underwater grinding
+underwater machining
+underwater fabrication
+subsea fabrication
+pipeline fabrication
+offshore fabrication
+marine fabrication
+offshore logistics
+subsea logistics
+marine logistics
+diving logistics
+offshore support vessel
+platform support vessel
+construction support vessel
+ROV support vessel
+subsea intervention vessel
+underwater installation
+pipeline installation services
+subsea installation services
+offshore installation services
+subsea commissioning
+offshore commissioning
+pipeline commissioning
+subsea testing
+pipeline testing
+pressure testing
+hydrotest
+subsea integrity management
+pipeline integrity management
+asset integrity management
+subsea asset management
+offshore asset management
+marine inspection services
+underwater monitoring services
+subsea monitoring services
+offshore monitoring services
+pipeline monitoring services
+offshore facility inspection
+subsea facility inspection
+platform facility inspection
+marine facility inspection
+subsea structure repair
+offshore structure repair
+pipeline structure repair
+subsea stabilization services
+seabed stabilization services
+marine stabilization services
+offshore stabilization services
+pipeline stabilization services\
+bawah air
+bawah laut
+penyelaman
+penyelaman komersial
+penyelaman lepas pantai
+penyelaman saturasi
+penyelaman suplai permukaan
+jasa penyelaman
+kontraktor penyelaman
+kapal pendukung penyelaman
+inspeksi penyelaman
+survei penyelaman
+pemeliharaan penyelaman
+perbaikan penyelaman
+jasa subsea
+jasa offshore
+jasa kelautan
+inspeksi bawah air
+inspeksi subsea
+inspeksi offshore
+inspeksi pipa
+inspeksi platform
+inspeksi struktur
+inspeksi jacket
+inspeksi FPSO
+inspeksi mooring
+inspeksi jangkar
+inspeksi kepala sumur
+inspeksi manifold
+inspeksi flowline
+inspeksi riser
+inspeksi pipa bawah laut
+pemeliharaan bawah air
+pemeliharaan subsea
+pemeliharaan offshore
+pemeliharaan pipa
+pemeliharaan platform
+pemeliharaan struktur
+perbaikan bawah air
+perbaikan subsea
+perbaikan offshore
+perbaikan pipa
+perbaikan kebocoran pipa
+integritas pipa
+integritas aset
+integritas subsea
+integritas struktur
+monitoring pipa
+monitoring subsea
+monitoring bawah air
+deteksi kebocoran
+deteksi kebocoran subsea
+instalasi pipa
+instalasi subsea
+instalasi offshore
+penyambungan subsea
+penyambungan pipa
+instalasi spool pipa
+pemasangan clamp
+perbaikan clamp pipa
+perbaikan coating pipa
+pemasangan anoda
+penggantian anoda
+proteksi katodik
+survei proteksi katodik
+inspeksi proteksi katodik
+inspeksi korosi
+pembersihan biota laut
+pembersihan bawah air
+pembersihan struktur
+pembersihan jet air tekanan tinggi
+pemotongan bawah air
+pengelasan bawah air
+pemasangan baut bawah air
+penegangan baut
+grouting bawah laut
+perlindungan erosi dasar laut
+stabilisasi dasar laut
+pemetaan subsea
+survei dasar laut
+survei batimetri
+survei geofisika
+survei geoteknik
+ROV
+inspeksi ROV
+survei ROV
+intervensi ROV
+dukungan ROV
+jasa ROV
+operasi ROV
+pemeliharaan ROV
+perbaikan ROV
+monitoring ROV
+kamera bawah air
+fotografi bawah air
+video inspeksi bawah air
+survei sonar
+sonar side scan
+survei multibeam
+inspeksi kabel bawah laut
+instalasi kabel bawah laut
+inspeksi kabel fiber optik
+instalasi kabel fiber optik
+inspeksi umbilical
+instalasi umbilical
+perbaikan umbilical
+instalasi riser
+instalasi flowline
+instalasi manifold
+instalasi kepala sumur
+konstruksi platform
+konstruksi offshore
+konstruksi subsea
+konstruksi kelautan
+rekayasa offshore
+rekayasa subsea
+rekayasa pipa
+rekayasa kelautan
+proyek subsea
+proyek offshore
+proyek kelautan
+dokumentasi bawah air
+dokumentasi subsea
+dokumentasi offshore
+peralatan penyelaman
+helm penyelam
+kabel penyelam
+baju selam
+ruang penyelaman
+ruang dekompresi
+ruang hiperbarik
+kompresor penyelaman
+sistem kontrol penyelaman
+panel penyelaman
+supervisor penyelaman
+teknisi penyelaman
+tim penyelam
+teknisi offshore
+teknisi subsea
+pilot ROV
+supervisor ROV
+inspektor kelautan
+inspektor offshore
+inspektor subsea
+inspektor pipa
+inspektor struktur
+insinyur korosi
+insinyur offshore
+insinyur subsea
+insinyur kelautan
+jasa inspeksi bawah air
+jasa inspeksi subsea
+jasa inspeksi offshore
+jasa inspeksi pipa
+jasa inspeksi penyelaman
+jasa inspeksi ROV
+jasa survei subsea
+jasa survei kelautan
+jasa survei offshore
+intervensi subsea
+jasa intervensi subsea
+intervensi pipa
+intervensi offshore
+intervensi bawah air
+inspeksi aset subsea
+inspeksi aset offshore
+inspeksi aset pipa
+inspeksi aset struktur
+pemeliharaan aset subsea
+pemeliharaan aset pipa
+pemeliharaan aset offshore
+jasa pembersihan subsea
+jasa pembersihan bawah air
+pembersihan pipa
+coating subsea
+coating anti korosi
+coating pipa
+coating kelautan
+blasting bawah air
+alat hidrolik
+alat hidrolik subsea
+pengeboran bawah air
+penggerindaan bawah air
+permesinan bawah air
+fabrikasi bawah air
+fabrikasi subsea
+fabrikasi pipa
+fabrikasi offshore
+fabrikasi kelautan
+logistik offshore
+logistik subsea
+logistik kelautan
+logistik penyelaman
+kapal pendukung offshore
+kapal pendukung platform
+kapal pendukung konstruksi
+kapal pendukung ROV
+kapal intervensi subsea
+instalasi bawah air
+jasa instalasi pipa
+jasa instalasi subsea
+jasa instalasi offshore
+commissioning subsea
+commissioning offshore
+commissioning pipa
+pengujian subsea
+pengujian pipa
+uji tekanan
+hydrotest
+manajemen integritas subsea
+manajemen integritas pipa
+manajemen integritas aset
+manajemen aset subsea
+manajemen aset offshore
+jasa inspeksi kelautan
+jasa monitoring bawah air
+jasa monitoring subsea
+jasa monitoring offshore
+jasa monitoring pipa
+inspeksi fasilitas offshore
+inspeksi fasilitas subsea
+inspeksi fasilitas platform
+inspeksi fasilitas kelautan
+perbaikan struktur subsea
+perbaikan struktur offshore
+perbaikan struktur pipa
+jasa stabilisasi subsea
+jasa stabilisasi dasar laut
+jasa stabilisasi kelautan
+jasa stabilisasi offshore
+jasa stabilisasi pipa
